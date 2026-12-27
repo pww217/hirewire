@@ -1,5 +1,10 @@
 # HireWire
 
+> **Superseded — not under development.** HireWire has been folded into
+> [zenith](https://github.com/pww217/zenith), the active profile-based job
+> search project. This repository is archived and kept read-only for
+> reference.
+
 Company-first job tracker. Add the companies you care about, and HireWire polls their ATS job boards (Greenhouse, Lever, Ashby) automatically — twice a day and on demand — displaying all open roles in a single searchable dashboard.
 
 ## Structure
